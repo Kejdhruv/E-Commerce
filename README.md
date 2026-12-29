@@ -1,4 +1,4 @@
-# Assignment3
+# E-Commerce
 A full-stack **E-commerce application** built with **MongoDB, Express.js, React.js, Node.js (MERN)** and **JWT-based authentication**.  
 Users can browse products, manage their cart, place orders, and view profile information in a responsive and aesthetic dashboard.
 
